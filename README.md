@@ -50,6 +50,6 @@ range of budgets, prints the table above, and saves `adversarial_examples.png`.
 
 ## Files
 
-- `attacks.py` — the attack implementations and metrics (the point of the repo)
-- `model.py` — a compact CNN, MNIST loaders, and a short training loop
-- `demo.py` — trains the model, runs the attacks, writes the figure
+- `attacks.py`, the attack implementations and metrics (the point of the repo)
+- `model.py`, a compact CNN, MNIST loaders, and a short training loop
+- `demo.py`, trains the model, runs the attacks, writes the figure
